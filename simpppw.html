@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studi Kasus SIMPPPW | Muhammad Reyhan Fadina R.</title>
+
+  <meta name="description"
+    content="Studi kasus analisis dan perancangan sistem SIMPPPW - Sistem Informasi Manajemen Pencatatan Proyek Pembuatan Website (Keyz Studio) oleh Muhammad Reyhan Fadina R.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2.10">
+</head>
+
+<body class="case-study-page">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html#hero" class="brand-link">
+        <span class="brand-name">Reyhan Fadinar.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navLinks">
+          <li><a href="index.html#tentang" class="nav-item-link" data-i18n="about">Tentang</a></li>
+          <li><a href="index.html#pengalaman" class="nav-item-link" data-i18n="experience">Pengalaman</a></li>
+          <li><a href="index.html#proyek" class="nav-item-link active" data-i18n="projects">Proyek</a></li>
+          <li><a href="index.html#keahlian" class="nav-item-link" data-i18n="skills">Core Skills</a></li>
+          <li><a href="index.html#pencapaian" class="nav-item-link" data-i18n="achievements">Pencapaian</a></li>
+          <li><a href="index.html#sertifikasi" class="nav-item-link" data-i18n="certifications">Sertifikasi</a></li>
+          <li><a href="index.html#kontak" class="nav-item-link" data-i18n="contact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" aria-label="Language switcher">
+          <button class="lang-btn active" type="button" data-lang="id">ID</button>
+          <button class="lang-btn" type="button" data-lang="en">EN</button>
+        </div>
+        <a href="assets/CV_MuhammadReyhanFadinar_QA_2026.pdf?v=2" download="CV_MuhammadReyhanFadinar_QA_2026.pdf"
+          target="_blank" class="btn-nav-cv" title="Unduh CV Muhammad Reyhan Fadina R (PDF)">CV</a>
+        <button type="button" class="mobile-menu-btn" id="mobileToggle" aria-label="Menu Navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Breadcrumb -->
+    <div class="case-breadcrumb-nav">
+      <a href="index.html#proyek" data-i18n="caseAllProjectsArrow">&larr; Semua proyek</a>
+      <span>/</span>
+      <span data-i18n="caseProjectSimpppw">SIMPPPW</span>
+    </div>
+
+    <!-- Hero Banner -->
+    <div class="case-hero-banner">
+      <div class="case-hero-media">
+        <div class="project-visual-stack" aria-hidden="true">
+          <img src="assets/simpppw-analisis/ui-dashboard-admin.png" alt="" class="mockup-sheet sheet-back" loading="lazy" />
+          <img src="assets/simpppw-analisis/ui-kelola-tugas.png" alt="" class="mockup-sheet sheet-mid" loading="lazy" />
+          <img src="assets/simpppw-analisis/ui-dashboard-pm.png" alt="" class="mockup-sheet sheet-front" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="case-hero-title-box">
+        <div class="case-hero-logo-row">
+          <div class="case-hero-logo" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">
+            <svg class="case-hero-logo-img" viewBox="0 0 64 64" role="img" aria-label="Logo SIMPPPW Keyz Studio"
+              aria-hidden="true">
+              <rect x="6" y="6" width="52" height="52" rx="14" fill="#EFF6FF"></rect>
+              <rect x="16" y="16" width="32" height="22" rx="4" fill="#1D4ED8"></rect>
+              <path d="M23 24l-4 3 4 3M41 24l4 3-4 3M34 22l-4 10" stroke="#FFFFFF" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+              <path d="M18 44h28M22 49h16" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <h1 class="case-hero-h1" data-i18n="caseHeroTitleSimpppw">SIMPPPW &mdash; Sistem Informasi Manajemen Pencatatan Proyek Pembuatan Website</h1>
+        </div>
+        <p class="case-hero-desc" data-i18n="caseHeroDescSimpppw">
+          Perancangan sistem informasi manajemen pencatatan proyek, pembagian tugas developer, penjadwalan timeline, dan
+          rencana pengujian perangkat lunak (SKPL/DPL &amp; Black Box Test Plan) untuk studi kasus Keyz Studio.
+        </p>
+
+        <!-- Official Credential Documents Strip -->
+        <div class="case-hero-docs-strip">
+          <span class="case-hero-docs-label" data-i18n="caseOfficialCredentials">Dokumen Analisis Resmi:</span>
+          <a href="assets/simpppw-analisis/Dokumen Analisis/DPL PROYEK 1.pdf" target="_blank" class="case-hero-doc-pill"
+            title="Buka Dokumen Perancangan Perangkat Lunak / SKPL & Test Plan (PDF)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span data-i18n="caseDplDocSimpppw">Dokumen SKPL &amp; DPL (76 Hal PDF) ↗</span>
+          </a>
+          <a href="assets/simpppw-analisis/Dokumen Analisis/LAPORAN PROYEK 1.pdf" target="_blank" class="case-hero-doc-pill"
+            title="Buka Laporan Analisis & Perancangan Proyek I (PDF)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span data-i18n="caseReportDocSimpppw">Laporan Analisis Sistem (71 Hal PDF) ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Metadata Strip -->
+    <div class="case-meta-grid">
+      <div class="case-meta-cell">
+        <span data-i18n="caseActivity">Kegiatan</span>
+        <strong data-i18n="caseActivityValueSimpppw">Proyek Akademik I (Prototyping)</strong>
+      </div>
+      <div class="case-meta-cell">
+        <span data-i18n="caseInstitution">Studi Kasus</span>
+        <strong data-i18n="caseInstitutionValueSimpppw">Keyz Studio (Software House)</strong>
+      </div>
+      <div class="case-meta-cell">
+        <span data-i18n="caseRole">Peran Saya</span>
+        <strong data-i18n="caseRoleValueSimpppw">System Analyst &amp; QA Test Planner</strong>
+      </div>
+      <div class="case-meta-cell">
+        <span data-i18n="casePeriod">Periode</span>
+        <strong data-i18n="casePeriodValueSimpppw">Nov 2024 &ndash; Feb 2025</strong>
+      </div>
+    </div>
+
+    <!-- Tools Strip -->
+    <div class="case-tools-strip">
+      <span class="case-tools-tag" data-i18n="caseTools">Tools:</span>
+      <span class="tool-chip"><img src="assets/icons/bizagi.svg" alt="Bizagi Modeler" class="tool-chip-icon" /> Bizagi Modeler</span>
+      <span class="tool-chip"><img src="assets/icons/bpmn.svg" alt="BPMN 2.0" class="tool-chip-icon" /> BPMN 2.0</span>
+      <span class="tool-chip"><img src="assets/icons/powerdesigner.svg" alt="PowerDesigner" class="tool-chip-icon" /> PowerDesigner (DFD/CDM/PDM)</span>
+      <span class="tool-chip"><img src="assets/icons/microsoft.svg" alt="Microsoft Visio" class="tool-chip-icon" /> Microsoft Visio</span>
+      <span class="tool-chip"><img src="assets/icons/drawio.svg" alt="draw.io" class="tool-chip-icon" /> draw.io</span>
+      <span class="tool-chip"><img src="assets/icons/figma.svg" alt="Figma" class="tool-chip-icon" /> Figma Prototype</span>
+      <span class="tool-chip"><img src="assets/icons/testing.svg" alt="Black Box Testing" class="tool-chip-icon" /> Black Box Test Plan</span>
+    </div>
+
+    <!-- Metrics Grid -->
+    <div class="case-metrics-grid">
+      <div class="case-metric-box">
+        <span class="case-metric-num">33</span>
+        <span class="case-metric-label" data-i18n="caseMetricFrSimpppw">Kebutuhan fungsional (SKPL)</span>
+      </div>
+      <div class="case-metric-box">
+        <span class="case-metric-num">4</span>
+        <span class="case-metric-label" data-i18n="caseMetricRolesSimpppw">Hak akses peran sistem</span>
+      </div>
+      <div class="case-metric-box">
+        <span class="case-metric-num">5</span>
+        <span class="case-metric-label" data-i18n="caseMetricErdsSimpppw">Entitas data (ERD/CDM/PDM)</span>
+      </div>
+      <div class="case-metric-box">
+        <span class="case-metric-num">24</span>
+        <span class="case-metric-label" data-i18n="caseMetricTestingSimpppw">Rencana uji Black Box (PDHUPL)</span>
+      </div>
+    </div>
+
+    <!-- Main Content Layout with Sticky Sidebar -->
+    <div class="case-study-body-grid">
+
+      <!-- Sticky Sidebar -->
+      <aside class="case-nav-sidebar">
+        <div class="case-nav-sidebar-title" data-i18n="caseInsideStudy">DI DALAM STUDI KASUS</div>
+        <a href="#konteks" class="case-nav-sidebar-link active" data-i18n="caseProjectContext">Konteks proyek</a>
+        <a href="#analisis" class="case-nav-sidebar-link" data-i18n="caseNeedsAnalysis">01 Analisis Kebutuhan</a>
+        <a href="#proses-bisnis" class="case-nav-sidebar-link" data-i18n="caseBusinessProcess">02 Pemodelan Proses Bisnis</a>
+        <a href="#perancangan" class="case-nav-sidebar-link" data-i18n="caseSystemDesign">03 Perancangan Sistem</a>
+        <a href="#implementasi" class="case-nav-sidebar-link" data-i18n="casePrototypeSimpppw">04 Prototipe Antarmuka</a>
+        <a href="#pengujian" class="case-nav-sidebar-link" data-i18n="caseTestingDoc">05 Dokumentasi &amp; QA</a>
+        <a href="#dampak" class="case-nav-sidebar-link" data-i18n="caseResults">Hasil pekerjaan</a>
+      </aside>
+
+      <!-- Main Column -->
+      <div class="case-main-content">
+
+        <!-- SECTION: KONTEKS PROYEK -->
+        <section id="konteks" class="case-content-section">
+          <h2 class="case-section-h2" data-i18n="caseConceptTitle">Latar Belakang Permasalahan</h2>
+          <p class="case-text-p" data-i18n="caseProblemBackgroundTextSimpppw">
+            Keyz Studio adalah perusahaan jasa pembuatan website yang menangani puluhan proyek klien (landing page sekolah,
+            e-commerce, hingga sistem pengelolaan data). Namun pencatatan proyek internal masih tersebar di berbagai
+            platform, sehingga menyulitkan koordinasi antara Admin/Analys, Project Manager, Developer, dan CEO.
+          </p>
+
+          <div class="case-problem-cards-row">
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-folder" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#2563EB"></rect><path d="M8.2 10h3.4l1 1h5.2v5.6a1 1 0 0 1-1 1H8.2a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" fill="none"></path></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseProblem1TitleSimpppw">Dokumentasi Tersebar</h3>
+              <p class="case-problem-desc" data-i18n="caseProblem1TextSimpppw">
+                Dokumen kebutuhan klien dan catatan progres proyek tersimpan terpisah di berbagai media, rawan hilang dan
+                sulit diakses tim saat dibutuhkan.
+              </p>
+            </div>
+
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-doc" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#4F46E5"></rect><path d="M9 8.6h6M9 12h6M9 15.4h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"></path></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseProblem2TitleSimpppw">Pembagian Tugas Kurang Tertata</h3>
+              <p class="case-problem-desc" data-i18n="caseProblem2TextSimpppw">
+                Tanpa alokasi tugas yang terdokumentasi jelas, berisiko terjadi tumpang tindih pengerjaan fitur antar
+                developer dan kebingungan tanggung jawab.
+              </p>
+            </div>
+
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-warning" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#F59E0B"></rect><path d="M12 7.6l5.2 9H6.8l5.2-9z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round" fill="none"></path><path d="M12 10.4v3.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"></path><circle cx="12" cy="15" r="0.85" fill="#fff"></circle></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseProblem3TitleSimpppw">Jadwal &amp; Progres Sulit Dipantau</h3>
+              <p class="case-problem-desc" data-i18n="caseProblem3TextSimpppw">
+                Project Manager dan CEO kesulitan melacak progres harian secara real-time, memicu potensi keterlambatan
+                deadline proyek website.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-callout-box">
+            <strong data-i18n="caseProjectGoalSimpppw">Solusi Rancangan Sistem (SDLC Prototyping):</strong>
+            <span data-i18n="caseProjectGoalTextSimpppw">Menyusun blueprint lengkap SIMPPPW berbasis web mencakup elisitasi SKPL (33 kebutuhan fungsional &amp; 9 non-fungsional), pemodelan BPMN &amp; DFD, desain basis data ERD/CDM/PDM, prototipe UI Figma untuk 4 peran, serta Matriks Kerunutan dan Rencana Pengujian Black Box.</span>
+          </div>
+        </section>
+
+        <!-- SECTION: 01 ANALISIS KEBUTUHAN -->
+        <section id="analisis" class="case-content-section">
+          <span class="case-section-num-tag">01</span>
+          <h2 class="case-section-h2" data-i18n="caseAnalysisTitleSimpppw">Analisis Kebutuhan &amp; Pemodelan Masalah</h2>
+          <p class="case-text-p" data-i18n="caseAnalysisDescSimpppw">
+            Melakukan analisis sistem berjalan di Keyz Studio menggunakan Rantai Nilai Porter, Diagram Ishikawa (Fishbone),
+            kamus data elementer/komposit, serta perumusan Business Rules dan spesifikasi kebutuhan (SKPL) dengan
+            metode SDLC Prototyping.
+          </p>
+
+          <div class="case-tags-strip">
+            <span class="tag-clean">Porter Value Chain</span>
+            <span class="tag-clean">Ishikawa (Fishbone)</span>
+            <span class="tag-clean">33 Functional Requirements</span>
+            <span class="tag-clean">9 Non-Functional Requirements</span>
+            <span class="tag-clean">Kamus Data &amp; Business Rules</span>
+          </div>
+
+          <div class="case-callout-box">
+            <strong data-i18n="caseDesignRelationSimpppw">Kaitan dengan rancangan:</strong>
+            <span data-i18n="caseDesignRelationTextSimpppw">Dari 5 Business Rules utama (persetujuan akhir PM, evaluasi proyek, autentikasi akun resmi, audit trail perubahan, dan retensi data 5 tahun), seluruh kebutuhan diturunkan ke dalam 7 modul fungsional terstruktur (SIMPPPW-F-100 s/d SIMPPPW-F-704).</span>
+          </div>
+
+          <div class="case-gallery-3col case-gallery-compact">
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/fig-rantai-nilai-porter.png"
+              data-caption="Analisis Rantai Nilai Porter Pencatatan Proyek Keyz Studio">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/fig-rantai-nilai-porter.png" alt="Rantai Nilai Porter SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title" data-i18n="casePorterTitleSimpppw">Analisis Rantai Nilai Porter</div>
+                <div class="case-ui-sub" data-i18n="casePorterSubSimpppw">Memetakan aktivitas utama (analisis kebutuhan, jadwal/tugas, laporan) &amp; pendukung (SDM, TI, infrastruktur).</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/fig-ishikawa.png"
+              data-caption="Diagram Ishikawa (Fishbone) Akar Masalah Pencatatan Proyek">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/fig-ishikawa.png" alt="Diagram Ishikawa SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title" data-i18n="caseIshikawaTitleSimpppw">Diagram Ishikawa (Fishbone)</div>
+                <div class="case-ui-sub" data-i18n="caseIshikawaSubSimpppw">Mengurai penyebab lambatnya pencatatan proyek dari aspek Metode dan Manusia.</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/fig-struktur-menu.png"
+              data-caption="Hirarki Struktur Menu Multi-Peran SIMPPPW">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/fig-struktur-menu.png" alt="Struktur Menu SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title" data-i18n="caseMenuStructureTitleSimpppw">Struktur Menu 4 Peran</div>
+                <div class="case-ui-sub" data-i18n="caseMenuStructureSubSimpppw">Pemetaan modul akses untuk Admin/Analys, Project Manager, Developer, dan CEO.</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Role & Responsibility Table -->
+          <div class="table-scroll-hint">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+            <span data-i18n="caseTableHintSimpppw">Geser tabel ke samping untuk melihat detail peran &amp; hak akses</span>
+          </div>
+          <div class="qa-table-wrap">
+            <table class="qa-table">
+              <thead>
+                <tr>
+                  <th data-i18n="caseActorRoleSimpppw">Aktor (Peran)</th>
+                  <th data-i18n="caseResponsibilitySimpppw">Tugas &amp; Tanggung Jawab dalam Sistem</th>
+                  <th data-i18n="caseAccessRightsSimpppw">Hak Akses Sistem</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Admin / Analys</strong></td>
+                  <td>Melayani klien untuk elisitasi dan konfirmasi kebutuhan website, mengelola akun pengguna, serta menginput dokumen kebutuhan proyek.</td>
+                  <td><span class="tag-clean">Kelola User &amp; Kebutuhan</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Project Manager (PM)</strong></td>
+                  <td>Meninjau data kebutuhan, membuat proyek, membagi tugas harian kepada developer, menyusun timeline jadwal, dan membuat rekap laporan.</td>
+                  <td><span class="tag-clean">Proyek, Tugas, Jadwal &amp; Laporan</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Developer</strong></td>
+                  <td>Melihat daftar tugas harian yang ditugaskan PM, memantau timeline pengerjaan pada kalender/jadwal, serta memperbarui progres pengerjaan.</td>
+                  <td><span class="tag-clean">Lihat Tugas &amp; Jadwal</span></td>
+                </tr>
+                <tr>
+                  <td><strong>CEO</strong></td>
+                  <td>Memantau grafik statistik kinerja proyek dan meninjau laporan rekapitulasi proyek bulanan/tahunan sebagai dasar keputusan strategis.</td>
+                  <td><span class="tag-clean">Dashboard &amp; Lihat Laporan</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION: 02 PEMODELAN PROSES BISNIS -->
+        <section id="proses-bisnis" class="case-content-section">
+          <span class="case-section-num-tag">02</span>
+          <h2 class="case-section-h2" data-i18n="caseBusinessTitleSimpppw">Pemodelan Proses Bisnis (BPMN 2.0)</h2>
+          <p class="case-text-p" data-i18n="caseBusinessDescSimpppw">
+            Memodelkan alur proses bisnis pencatatan proyek menggunakan standar BPMN 2.0 di Bizagi Modeler, mulai dari
+            proses utama hingga sub-proses analisis kebutuhan klien, pembagian tugas/jadwal, dan pelaporan ke CEO.
+          </p>
+
+          <div class="case-tags-strip">
+            <span class="tag-clean">BPMN 2.0 (Bizagi Modeler)</span>
+            <span class="tag-clean">Swimlane Multi-Actor</span>
+            <span class="tag-clean">Data Object &amp; Gateway</span>
+          </div>
+
+          <div class="case-gallery-2col case-gallery-compact">
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/bpmn-utama.png"
+              data-caption="BPMN Proses Utama Pencatatan Proyek Pembuatan Website">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/bpmn-utama.png" alt="BPMN Proses Utama SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">BPMN Proses Utama Pencatatan Proyek</div>
+                <div class="case-ui-sub">Alur end-to-end dari analisis kebutuhan Admin hingga pembuatan jadwal, tugas, dan rekap laporan PM.</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/bpmn-analisis-kebutuhan.png"
+              data-caption="BPMN Sub-Proses Menganalisis Kebutuhan Website">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/bpmn-analisis-kebutuhan.png" alt="BPMN Analisis Kebutuhan SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">BPMN Menganalisis Kebutuhan Website</div>
+                <div class="case-ui-sub">Interaksi Admin, Client, dan Project Manager dalam validasi kesesuaian dokumen kebutuhan proyek.</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/bpmn-jadwal-tugas.png"
+              data-caption="BPMN Sub-Proses Mencatat Jadwal dan Pembagian Tugas">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/bpmn-jadwal-tugas.png" alt="BPMN Jadwal dan Tugas SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">BPMN Jadwal &amp; Pembagian Tugas</div>
+                <div class="case-ui-sub">Alur paralel pembuatan jadwal dan tugas oleh PM hingga pelaksanaan, pengujian, dan revisi oleh Developer.</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/bpmn-laporan.png"
+              data-caption="BPMN Sub-Proses Membuat Laporan Bulanan">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/bpmn-laporan.png" alt="BPMN Membuat Laporan SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">BPMN Pembuatan &amp; Review Laporan</div>
+                <div class="case-ui-sub">Rekapitulasi kinerja proyek bulanan oleh Project Manager dan pengecekan kelayakan oleh CEO.</div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION: 03 PERANCANGAN SISTEM & BASIS DATA -->
+        <section id="perancangan" class="case-content-section">
+          <span class="case-section-num-tag">03</span>
+          <h2 class="case-section-h2" data-i18n="caseDesignTitleSimpppw">Perancangan Sistem &amp; Basis Data (DFD, ERD, CDM &amp; PDM)</h2>
+          <p class="case-text-p" data-i18n="caseDesignDescSimpppw">
+            Merancang arsitektur aliran data terstruktur mulai dari Context Diagram, Data Flow Diagram (DFD) Level 1 &amp;
+            Level 2 pada 7 proses, serta skema data relasional menggunakan Entity Relationship Diagram (ERD), Conceptual
+            Data Model (CDM), dan Physical Data Model (PDM) di PowerDesigner.
+          </p>
+
+          <div class="case-tags-strip">
+            <span class="tag-clean">Context Diagram</span>
+            <span class="tag-clean">DFD Level 1 &amp; Level 2 (7 Proses)</span>
+            <span class="tag-clean">ERD (5 Entitas)</span>
+            <span class="tag-clean">CDM &amp; PDM (PowerDesigner)</span>
+          </div>
+
+          <div class="case-diagram-inspector-card">
+            <div class="case-diagram-img-wrap open-lightbox-trigger" data-img="assets/simpppw-analisis/diagram-konteks.png"
+              data-caption="Context Diagram SIMPPPW - Interaksi 4 Aktor Utama">
+              <img src="assets/simpppw-analisis/diagram-konteks.png" alt="Context Diagram SIMPPPW" />
+              <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+            </div>
+            <div class="case-diagram-caption-box">
+              <div>
+                <div class="case-diagram-caption-title">Context Diagram SIMPPPW</div>
+                <div class="case-diagram-caption-sub">Memetakan arus data masuk dan keluar antara Admin, Project Manager, Developer, dan CEO.</div>
+              </div>
+              <span class="tag-clean">Context Diagram</span>
+            </div>
+          </div>
+
+          <div class="case-diagram-inspector-card">
+            <div class="case-diagram-img-wrap open-lightbox-trigger" data-img="assets/simpppw-analisis/diagram-dfd-level1.jpg"
+              data-caption="Data Flow Diagram (DFD) Level 1 - 7 Proses Sistem & 5 Data Store">
+              <img src="assets/simpppw-analisis/diagram-dfd-level1.jpg" alt="DFD Level 1 SIMPPPW" />
+              <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+            </div>
+            <div class="case-diagram-caption-box">
+              <div>
+                <div class="case-diagram-caption-title">Data Flow Diagram (DFD) Level 1</div>
+                <div class="case-diagram-caption-sub">Dekomposisi 7 proses utama: Validasi Login, Kelola User, Kebutuhan, Proyek, Tugas, Jadwal, dan Laporan.</div>
+              </div>
+              <span class="tag-clean">DFD Level 1</span>
+            </div>
+          </div>
+
+          <div class="case-gallery-2col case-gallery-compact">
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/diagram-erd.jpg"
+              data-caption="Entity Relationship Diagram (ERD) SIMPPPW - 5 Entitas">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/diagram-erd.jpg" alt="ER Diagram SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">Entity Relationship Diagram (ERD)</div>
+                <div class="case-ui-sub">Relasi antar entitas User, Kebutuhan, Proyek, Tugas, dan Jadwal beserta kardinalitasnya.</div>
+              </div>
+            </article>
+
+            <article class="case-ui-card open-lightbox-trigger" data-img="assets/simpppw-analisis/diagram-pdm.png"
+              data-caption="Physical Data Model (PDM) PowerDesigner SIMPPPW">
+              <div class="case-ui-img-wrap">
+                <img src="assets/simpppw-analisis/diagram-pdm.png" alt="Physical Data Model SIMPPPW" loading="lazy" />
+                <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+              </div>
+              <div class="case-ui-info-box">
+                <div class="case-ui-title">Physical Data Model (PDM)</div>
+                <div class="case-ui-sub">Skema tabel fisik dengan tipe data, panjang karakter, Primary Key, dan Foreign Key.</div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION: 04 PROTOTIPE ANTARMUKA -->
+        <section id="implementasi" class="case-content-section">
+          <span class="case-section-num-tag">04</span>
+          <h2 class="case-section-h2" data-i18n="caseImplementTitleSimpppw">Prototipe Antarmuka Sistem (Figma)</h2>
+          <p class="case-text-p" data-i18n="caseImplementDescSimpppw">
+            Sesuai pendekatan SDLC Prototyping, seluruh kebutuhan fungsional divisualisasikan menjadi rancangan
+            antarmuka (UI wireframe &amp; prototype) di Figma untuk dievaluasi oleh stakeholder sebelum fase coding:
+          </p>
+
+          <div class="case-slideshow-wrap">
+            <div class="case-slideshow-track" id="simpppwSlideTrack">
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-login.png"
+                data-caption="Prototipe Halaman Login Multi-Peran Keyz Studio">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-login.png" alt="Prototipe Login SIMPPPW" />
+                  <span class="case-ui-role-pill">Semua Pengguna</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Halaman Login Multi-Peran</div>
+                  <div class="case-ui-sub">Autentikasi akun resmi untuk Admin/Analys, Project Manager, Developer, dan CEO.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-dashboard-admin.png"
+                data-caption="Prototipe Dashboard Admin / Analys SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-dashboard-admin.png" alt="Dashboard Admin SIMPPPW" />
+                  <span class="case-ui-role-pill">Admin / Analys</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Dashboard Admin / Analys</div>
+                  <div class="case-ui-sub">Ringkasan total user, daftar kebutuhan klien masuk, dan navigasi pengelolaan data.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-kelola-user.png"
+                data-caption="Prototipe Halaman Kelola User SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-kelola-user.png" alt="Kelola User SIMPPPW" />
+                  <span class="case-ui-role-pill">Admin / Analys</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Kelola User</div>
+                  <div class="case-ui-sub">Tambah, edit, cari, dan hapus pengguna beserta penetapan status jabatan/role.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-kelola-kebutuhan.png"
+                data-caption="Prototipe Halaman Kelola Kebutuhan Klien SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-kelola-kebutuhan.png" alt="Kelola Kebutuhan SIMPPPW" />
+                  <span class="case-ui-role-pill">Admin / Analys</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Kelola Kebutuhan</div>
+                  <div class="case-ui-sub">Pencatatan dan pemrosesan dokumen kebutuhan website dari masing-masing klien.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-dashboard-pm.png"
+                data-caption="Prototipe Dashboard Project Manager SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-dashboard-pm.png" alt="Dashboard Project Manager SIMPPPW" />
+                  <span class="case-ui-role-pill">Project Manager</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Dashboard Project Manager</div>
+                  <div class="case-ui-sub">Pemantauan total proyek, status progres (On Going, Delayed, Completed), tugas, dan jadwal.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-kelola-proyek.png"
+                data-caption="Prototipe Halaman Kelola Proyek SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-kelola-proyek.png" alt="Kelola Proyek SIMPPPW" />
+                  <span class="case-ui-role-pill">Project Manager</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Kelola Proyek</div>
+                  <div class="case-ui-sub">Pembuatan dan pemeliharaan kategori proyek beserta daftar fitur utama website.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-kelola-tugas.png"
+                data-caption="Prototipe Halaman Kelola Tugas Developer SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-kelola-tugas.png" alt="Kelola Tugas SIMPPPW" />
+                  <span class="case-ui-role-pill">Project Manager</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Kelola Tugas</div>
+                  <div class="case-ui-sub">Distribusi tugas harian ke masing-masing developer lengkap dengan deskripsi dan status.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-kelola-jadwal.png"
+                data-caption="Prototipe Halaman Kelola Jadwal SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-kelola-jadwal.png" alt="Kelola Jadwal SIMPPPW" />
+                  <span class="case-ui-role-pill">Project Manager</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Kelola Jadwal</div>
+                  <div class="case-ui-sub">Pengaturan timeline dan target tenggat waktu pengerjaan proyek website.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-dashboard-developer.png"
+                data-caption="Prototipe Dashboard Developer & Kalender Jadwal">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-dashboard-developer.png" alt="Dashboard Developer SIMPPPW" />
+                  <span class="case-ui-role-pill">Developer</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Dashboard &amp; Kalender Developer</div>
+                  <div class="case-ui-sub">Tampilan kalender pengingat jadwal dan daftar tugas aktif untuk pengembang.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-lihat-tugas.png"
+                data-caption="Prototipe Halaman Lihat Tugas Developer SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-lihat-tugas.png" alt="Lihat Tugas Developer SIMPPPW" />
+                  <span class="case-ui-role-pill">Developer</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Lihat Tugas Harian</div>
+                  <div class="case-ui-sub">Daftar tugas harian (Today Task) dengan aksi pembaruan status Kerjakan / Selesai.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-dashboard-ceo.png"
+                data-caption="Prototipe Dashboard CEO SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-dashboard-ceo.png" alt="Dashboard CEO SIMPPPW" />
+                  <span class="case-ui-role-pill">CEO</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Dashboard Eksekutif (CEO)</div>
+                  <div class="case-ui-sub">Visualisasi grafik statistik ringkasan kinerja proyek bagi pimpinan perusahaan.</div>
+                </div>
+              </div>
+
+              <div class="case-ui-card case-slide open-lightbox-trigger" data-img="assets/simpppw-analisis/ui-laporan-proyek.png"
+                data-caption="Prototipe Halaman Laporan Rekap Proyek CEO SIMPPPW">
+                <div class="case-ui-img-wrap">
+                  <img src="assets/simpppw-analisis/ui-laporan-proyek.png" alt="Laporan Proyek CEO SIMPPPW" />
+                  <span class="case-ui-role-pill">CEO</span>
+                  <button class="btn-inspect-overlay" data-i18n="caseViewDetail">Lihat lebih detail</button>
+                </div>
+                <div class="case-ui-info-box">
+                  <div class="case-ui-title">Menu Laporan Rekap Proyek</div>
+                  <div class="case-ui-sub">Pencarian dan peninjauan rekapitulasi proyek berdasarkan nama proyek dan tanggal.</div>
+                </div>
+              </div>
+
+            </div>
+            <button class="case-slide-nav prev" id="simpppwPrev" aria-label="Sebelumnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="case-slide-nav next" id="simpppwNext" aria-label="Berikutnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="case-slide-dots" id="simpppwSlideDots"></div>
+          </div>
+        </section>
+
+        <!-- SECTION: 05 DOKUMENTASI SKPL & RENCANA PENGUJIAN QA -->
+        <section id="pengujian" class="case-content-section">
+          <span class="case-section-num-tag">05</span>
+          <h2 class="case-section-h2" data-i18n="caseDocsQaTitleSimpppw">Dokumentasi SKPL, Matriks Kerunutan &amp; Rencana Uji QA</h2>
+          <p class="case-text-p" data-i18n="caseDocsQaDescSimpppw">
+            Menyusun dokumen resmi <strong>Spesifikasi Kebutuhan Perangkat Lunak (SKPL)</strong> dan
+            <strong>Dokumentasi Perangkat Lunak (DPL)</strong> setebal 76 halaman, mencakup pemetaan
+            <em>Traceability Matrix</em> (33 kebutuhan fungsional <code>SIMPPPW-F-100</code> s/d <code>704</code>)
+            serta perancangan <strong>24 butir rencana uji Black Box Testing</strong> (<code>PDHUPL-01</code> s/d
+            <code>PDHUPL-32</code>) pada 7 modul utama sistem.
+          </p>
+
+          <!-- Banner Tombol Bukti Dokumen DPL Resmi -->
+          <div class="case-bva-banner">
+            <div>
+              <div class="case-bva-banner-title">
+                <span data-i18n="caseQaEvidenceTitleSimpppw">Dokumen SKPL/DPL &amp; Rencana Pengujian Black Box (Bab 6)</span>
+                <span class="case-bva-badge" data-i18n="caseQaBadgeSimpppw">33 FR &middot; 24 Test Plan</span>
+              </div>
+              <div class="case-bva-banner-sub" data-i18n="caseQaEvidenceSubSimpppw">
+                Dokumentasi Perancangan SIMPPPW (Tabel 5.9–5.10 Matriks Kerunutan &amp; Tabel 6.1–6.3 Rencana Pengujian Black Box) &middot; ULBI &amp; Keyz Studio.
+              </div>
+            </div>
+            <a href="assets/simpppw-analisis/Dokumen Analisis/DPL PROYEK 1.pdf" target="_blank" class="case-bva-btn"
+              title="Buka Dokumen DPL / SKPL & Rencana Pengujian SIMPPPW (PDF)">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              <span data-i18n="caseQaEvidenceBtnSimpppw">Lihat Dokumen SKPL &amp; Test Plan (PDF) ↗</span>
+            </a>
+          </div>
+
+          <div class="table-scroll-hint">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+            <span data-i18n="caseTableHintFullSimpppw">Geser tabel ke samping untuk melihat matriks kerunutan SKPL &amp; PDHUPL</span>
+          </div>
+
+          <div class="qa-table-wrap">
+            <table class="qa-table">
+              <thead>
+                <tr>
+                  <th>ID SKPL &rarr; PDHUPL</th>
+                  <th>Kelas Uji (Modul)</th>
+                  <th>Butir Uji &amp; Cakupan Skenario</th>
+                  <th>Tingkat &amp; Metode Uji</th>
+                  <th>Status Dokumen</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-100</code><br><code>PDHUPL-01</code></td>
+                  <td><strong>Validasi Login</strong></td>
+                  <td>Validasi username, password, dan pemilihan role (Admin/Analys, PM, Developer, CEO).</td>
+                  <td>Pengujian Validasi (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-201..205</code><br><code>PDHUPL-02 s/d 06</code></td>
+                  <td><strong>Kelola User</strong></td>
+                  <td>Add, View, Edit, Delete, dan Search data pengguna sistem (5 skenario CRUD).</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-301..303</code><br><code>PDHUPL-09 s/d 11</code></td>
+                  <td><strong>Kelola Kebutuhan</strong></td>
+                  <td>Input data kebutuhan dari klien, pemrosesan status kebutuhan, dan tampilan daftar kebutuhan ke PM.</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-401..404</code><br><code>PDHUPL-15 s/d 18</code></td>
+                  <td><strong>Kelola Proyek</strong></td>
+                  <td>Buat data proyek baru, ubah spesifikasi proyek, hapus, dan tampilkan proyek (4 skenario).</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-501..504</code><br><code>PDHUPL-20 s/d 23</code></td>
+                  <td><strong>Kelola Tugas</strong></td>
+                  <td>Buat tugas harian, perbarui status tugas, tampilkan daftar tugas untuk developer, dan hapus tugas.</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-601..603</code><br><code>PDHUPL-27 s/d 29</code></td>
+                  <td><strong>Kelola Jadwal</strong></td>
+                  <td>Buat jadwal timeline, perbarui jadwal, lihat jadwal oleh developer, dan hapus jadwal.</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+                <tr>
+                  <td><code>SIMPPPW-SKPL-701..703</code><br><code>PDHUPL-30 s/d 32</code></td>
+                  <td><strong>Kelola Laporan</strong></td>
+                  <td>Buat rekap laporan proyek bulanan, cari laporan, dan tampilkan laporan kepada CEO.</td>
+                  <td>Pengujian Unit (Black Box)</td>
+                  <td><span class="status-badge-pass">&#10003; Terpetakan SKPL</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION: HASIL & DAMPAK -->
+        <section id="dampak" class="case-content-section">
+          <h2 class="case-section-h2" data-i18n="caseImpactTitleSimpppw">Hasil Pekerjaan &amp; Nilai Rancangan</h2>
+          <p class="case-text-p" data-i18n="caseImpactSummarySimpppw">
+            Perancangan SIMPPPW menghasilkan dokumentasi teknis berstandar akademik dan industri yang siap dijadikan
+            acuan langsung oleh tim developer maupun tim QA dalam proses implementasi dan pengujian aplikasi.
+          </p>
+
+          <div class="case-problem-cards-row">
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-doc" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#2563EB"></rect><path d="M9 8.6h6M9 12h6M9 15.4h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"></path></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseImpact1TitleSimpppw">Dokumen SKPL &amp; DPL 76 Halaman</h3>
+              <p class="case-problem-desc" data-i18n="caseImpact1TextSimpppw">
+                Spesifikasi kebutuhan fungsional, non-fungsional, kamus data, spesifikasi modul rinci, hingga dekomposisi fisik PHP terdokumentasi utuh.
+              </p>
+            </div>
+
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-validation" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#0F766E"></rect><path d="M8.4 12.2l2.1 2.1 5.1-5.3" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseImpact2TitleSimpppw">100% Traceability Matrix</h3>
+              <p class="case-problem-desc" data-i18n="caseImpact2TextSimpppw">
+                Seluruh 33 kebutuhan fungsional (SIMPPPW-F-100 s/d 704) terhubung langsung ke spesifikasi modul dan rencana uji PDHUPL.
+              </p>
+            </div>
+
+            <div class="case-problem-card">
+              <div class="case-problem-icon"><svg class="mini-app-icon icon-bolt" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#4F46E5"></rect><path d="M13.2 7.7L9.7 13h3l-1.6 3.8 5-6h-3l1.1-3.1z" fill="#fff"></path></svg></div>
+              <h3 class="case-problem-title" data-i18n="caseImpact3TitleSimpppw">Blueprint Siap Implementasi</h3>
+              <p class="case-problem-desc" data-i18n="caseImpact3TextSimpppw">
+                Dilengkapi 4 diagram BPMN, DFD Level 1 &amp; 2, CDM/PDM PowerDesigner, serta 12+ layar prototipe Figma yang tervalidasi.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Navigation -->
+        <div class="case-bottom-nav-box">
+          <a href="sipostam.html" class="btn-case-prev">&larr; Proyek Sebelumnya: SIPOSTAM</a>
+          <a href="sibansar.html" class="btn-case-next">Proyek Selanjutnya: SIBANSAR &rarr;</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- LIGHTBOX IMAGE ZOOM MODAL -->
+  <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button class="modal-close-btn" id="lightboxCloseBtn"
+        style="position: absolute; top: -42px; right: 0; background: #ffffff; color: #000;"
+        aria-label="Tutup gambar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <img src="" alt="Perbesar Gambar" id="lightboxImage" class="lightbox-image" />
+      <div id="lightboxCaption" class="lightbox-caption">Judul Gambar</div>
+    </div>
+  </div>
+
+  <div class="site-footer-bar">
+    <div class="container footer-bar-inner">
+      <div class="footer-brand-block">
+        <div class="footer-copyright">&copy; 2026 Muhammad Reyhan Fadina R. Hak cipta dilindungi.</div>
+      </div>
+
+      <div class="footer-role-text">Junior System Analyst &amp; QA Engineer</div>
+    </div>
+  </div>
+
+  <!-- Script for Lightbox & Smooth Scrolling -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const lightbox = document.getElementById('lightboxOverlay');
+      const lightboxImg = document.getElementById('lightboxImage');
+      const lightboxCap = document.getElementById('lightboxCaption');
+      const closeBtn = document.getElementById('lightboxCloseBtn');
+
+      document.querySelectorAll('.open-lightbox-trigger').forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          if (window.__isCaseSwiping) return;
+          const src = trigger.getAttribute('data-img');
+          const cap = trigger.getAttribute('data-caption');
+          if (src) {
+            lightboxImg.src = src;
+            lightboxCap.textContent = cap || 'Detail Gambar';
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+
+      if (closeBtn && lightbox) {
+        closeBtn.addEventListener('click', () => {
+          lightbox.classList.remove('active');
+          document.body.style.overflow = '';
+        });
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+          }
+        });
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox) {
+          lightbox.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      });
+
+      // Sidebar scroll spy
+      const sections = document.querySelectorAll('.case-content-section');
+      const navLinks = document.querySelectorAll('.case-nav-sidebar-link');
+      const navSidebar = document.querySelector('.case-nav-sidebar');
+      let scrollTimeout;
+      let clickLocked = false;
+      let lockTimer = null;
+
+      function setActiveLink(activeId) {
+        navLinks.forEach(link => {
+          const isMatch = link.getAttribute('href') === `#${activeId}`;
+          link.classList.toggle('active', isMatch);
+          if (isMatch && navSidebar && window.innerWidth <= 900) {
+            clearTimeout(scrollTimeout);
+            scrollTimeout = setTimeout(() => {
+              const leftPos = link.offsetLeft - (navSidebar.clientWidth / 2) + (link.clientWidth / 2);
+              navSidebar.scrollTo({ left: leftPos, behavior: 'smooth' });
+            }, 60);
+          }
+        });
+      }
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', function () {
+          const href = this.getAttribute('href');
+          if (href && href.startsWith('#')) {
+            const targetId = href.slice(1);
+            clickLocked = true;
+            clearTimeout(lockTimer);
+            setActiveLink(targetId);
+            lockTimer = setTimeout(() => {
+              clickLocked = false;
+            }, 900);
+          }
+        });
+      });
+
+      function updateSidebarSpy() {
+        if (clickLocked) return;
+
+        const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 90);
+        if (atBottom && sections.length > 0) {
+          const lastId = sections[sections.length - 1].getAttribute('id');
+          setActiveLink(lastId);
+          return;
+        }
+
+        const scrollPos = window.scrollY + 160;
+        let current = '';
+
+        sections.forEach(s => {
+          const top = s.getBoundingClientRect().top + window.scrollY;
+          if (scrollPos >= top) {
+            current = s.getAttribute('id');
+          }
+        });
+
+        if (current) {
+          setActiveLink(current);
+        }
+      }
+
+      window.addEventListener('scroll', updateSidebarSpy, { passive: true });
+      updateSidebarSpy();
+    });
+  </script>
+
+  <script src="js/main.js?v=2.15" charset="UTF-8"></script>
+
+  <!-- Case Study Auto Slideshow with Touch Swipe & Exact Pixel Translation -->
+  <script>
+    (function () {
+      function initSlide(trackId, dotsId, prevId, nextId) {
+        const track = document.getElementById(trackId);
+        const dotsContainer = document.getElementById(dotsId);
+        const prevBtn = document.getElementById(prevId);
+        const nextBtn = document.getElementById(nextId);
+        if (!track || !dotsContainer || !prevBtn || !nextBtn) return;
+
+        const slides = Array.from(track.querySelectorAll('.case-slide'));
+        if (slides.length === 0) return;
+
+        let current = 0;
+        let autoTimer = null;
+
+        dotsContainer.innerHTML = '';
+        slides.forEach(function (_, i) {
+          var dot = document.createElement('button');
+          dot.className = 'case-slide-dot' + (i === 0 ? ' active' : '');
+          dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+          dot.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            goTo(i);
+            resetAuto();
+          });
+          dotsContainer.appendChild(dot);
+        });
+        var dots = Array.from(dotsContainer.querySelectorAll('.case-slide-dot'));
+
+        function getSlideWidth() {
+          return track.parentElement.getBoundingClientRect().width;
+        }
+
+        function goTo(idx) {
+          current = (idx + slides.length) % slides.length;
+          const w = getSlideWidth();
+          track.style.transform = 'translateX(-' + (current * w) + 'px)';
+          dots.forEach(function (d, i) { d.classList.toggle('active', i === current); });
+        }
+
+        function next() { goTo(current + 1); resetAuto(); }
+        function prev() { goTo(current - 1); resetAuto(); }
+
+        function startAuto() {
+          if (!autoTimer) autoTimer = setInterval(next, 4500);
+        }
+        function stopAuto() { clearInterval(autoTimer); autoTimer = null; }
+        function resetAuto() { stopAuto(); startAuto(); }
+
+        prevBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          prev();
+        });
+        nextBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          next();
+        });
+
+        track.addEventListener('mouseenter', stopAuto);
+        track.addEventListener('mouseleave', startAuto);
+
+        let startX = 0;
+        let currentX = 0;
+        let hasSwiped = false;
+
+        track.addEventListener('touchstart', function (e) {
+          startX = e.touches[0].clientX;
+          currentX = startX;
+          hasSwiped = false;
+          stopAuto();
+        }, { passive: true });
+
+        track.addEventListener('touchmove', function (e) {
+          currentX = e.touches[0].clientX;
+          if (Math.abs(startX - currentX) > 12) {
+            hasSwiped = true;
+            window.__isCaseSwiping = true;
+          }
+        }, { passive: true });
+
+        track.addEventListener('touchend', function () {
+          const diff = startX - currentX;
+          if (hasSwiped && Math.abs(diff) > 40) {
+            if (diff > 0) next();
+            else prev();
+          } else {
+            startAuto();
+          }
+          setTimeout(function () {
+            window.__isCaseSwiping = false;
+          }, 180);
+        }, { passive: true });
+
+        window.addEventListener('resize', function () {
+          goTo(current);
+        });
+
+        goTo(0);
+        startAuto();
+      }
+
+      initSlide('simpppwSlideTrack', 'simpppwSlideDots', 'simpppwPrev', 'simpppwNext');
+    })();
+  </script>
+</body>
+
+</html>
