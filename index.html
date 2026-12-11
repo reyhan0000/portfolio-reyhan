@@ -32,6 +32,17 @@
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css?v=2.10">
+  <script>
+    (function () {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      var isReload = nav && nav.type === 'reload';
+      var isBack = nav && nav.type === 'back_forward';
+      var fromDetail = /\/(sibansar|sipostam|simpppw)\.html/i.test(document.referrer || '');
+      if (!isReload && (window.location.hash || isBack || fromDetail)) {
+        document.documentElement.classList.add('skip-preloader');
+      }
+    })();
+  </script>
 </head>
 
 <body>
@@ -392,6 +403,7 @@
                 sulit dipantau. Proyek ini mendigitalisasi alur bantuan ke dalam sistem web multi-peran (Admin, Petani,
                 Operator, Kabid).
               </p>
+              <button type="button" class="project-summary-more" aria-expanded="false" data-i18n="readMoreSummary">Selengkapnya</button>
 
               <div class="project-tags-row">
                 <span class="tag-clean" data-i18n="tagBva">BVA (28 Test Cases)</span>
@@ -488,6 +500,7 @@
                 rugi. Dibangun aplikasi kasir cepat terpadu dengan sinkronisasi stok otomatis dan laporan analitik
                 omset.
               </p>
+              <button type="button" class="project-summary-more" aria-expanded="false" data-i18n="readMoreSummary">Selengkapnya</button>
 
               <div class="project-tags-row">
                 <span class="tag-clean" data-i18n="tagAgileScrum">Agile Scrum</span>
@@ -575,6 +588,7 @@
               <p class="project-summary" data-i18n="projectThreeSummary">
                 Catatan proyek pembuatan website yang tersebar menghambat pembagian tugas dan pemantauan jadwal. Proyek ini menghasilkan dokumen SKPL/DPL (76 hal), pemodelan BPMN, DFD, ERD/CDM/PDM, prototipe Figma, serta 24 rencana uji Black Box.
               </p>
+              <button type="button" class="project-summary-more" aria-expanded="false" data-i18n="readMoreSummary">Selengkapnya</button>
 
               <div class="project-tags-row">
                 <span class="tag-clean" data-i18n="tagSkplDpl">SKPL &amp; DPL (33 FR)</span>

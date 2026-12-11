@@ -8,6 +8,7 @@ function initAll() {
   initMobilePreloader();
   initLanguageSwitcher();
   initNavigation();
+  initMobileSummaryToggles();
   initLightbox();
   initCopyButtons();
   initScrollAnimations();
@@ -515,6 +516,31 @@ function initNavigation() {
 }
 
 /* --------------------------------------------------------------------------
+   MOBILE PROJECT SUMMARY EXPAND / COLLAPSE
+   -------------------------------------------------------------------------- */
+function initMobileSummaryToggles() {
+  const buttons = document.querySelectorAll('.project-summary-more');
+  if (!buttons.length) return;
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const summary = btn.previousElementSibling;
+      if (!summary || !summary.classList.contains('project-summary')) return;
+
+      const expanded = summary.classList.toggle('is-expanded');
+      btn.setAttribute('aria-expanded', String(expanded));
+
+      const key = expanded ? 'readLessSummary' : 'readMoreSummary';
+      btn.setAttribute('data-i18n', key);
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'id';
+      const dict = translations[lang] || translations.id;
+      if (dict[key]) btn.textContent = dict[key];
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
    MOBILE SPLASH PRELOADER
    -------------------------------------------------------------------------- */
 function initMobilePreloader() {
@@ -523,7 +549,8 @@ function initMobilePreloader() {
   preloader.dataset.initialized = 'true';
 
   const isMobile = window.matchMedia('(max-width: 820px)').matches;
-  if (!isMobile) {
+  const skip = document.documentElement.classList.contains('skip-preloader');
+  if (!isMobile || skip) {
     preloader.remove();
     return;
   }
@@ -539,21 +566,22 @@ function initMobilePreloader() {
     { text: 'Muhammad', hud: 'SYSTEM_ANALYST', theme: 'theme-light', delay: 420 },
     { text: 'Reyhan', hud: 'QA_TESTER', theme: 'theme-dark', delay: 420 },
     { text: 'Fadinar.', hud: 'WEB_DEVELOPER', theme: 'theme-light', delay: 440 },
-    { text: 'Ready!', hud: 'COMPLETE', theme: 'theme-dark', delay: 680, dive: true }
+    { text: 'Ready!', hud: 'COMPLETE', theme: 'theme-dark', delay: 520 }
   ];
 
-  const totalDuration = steps.slice(0, 4).reduce((sum, s) => sum + s.delay, 0);
+  const totalDuration = steps.reduce((sum, s) => sum + s.delay, 0);
   const startTime = performance.now();
   let stepIdx = 0;
   let dismissed = false;
+  let dinoDived = false;
 
   document.body.style.overflow = 'hidden';
 
   const triggerDinoDive = () => {
-    if (bar) bar.style.width = '100%';
-    if (pct) pct.textContent = '100%';
+    if (dinoDived) return;
+    dinoDived = true;
     if (dino) {
-      dino.style.left = '100%';
+      dino.style.left = '50%';
       dino.classList.add('is-diving');
     }
     const hole = preloader.querySelector('.mobile-preloader-hole');
@@ -564,6 +592,8 @@ function initMobilePreloader() {
     if (dismissed) return;
     dismissed = true;
     triggerDinoDive();
+    if (bar) bar.style.width = '100%';
+    if (pct) pct.textContent = '100%';
     preloader.classList.add('is-done');
     document.body.style.overflow = '';
     setTimeout(() => preloader.remove(), 450);
@@ -575,7 +605,13 @@ function initMobilePreloader() {
     const value = Math.round(progress * 100);
     if (bar) bar.style.width = `${value}%`;
     if (pct) pct.textContent = `${value}%`;
-    if (dino) dino.style.left = `${value}%`;
+    if (!dinoDived) {
+      if (progress >= 0.5) {
+        triggerDinoDive();
+      } else if (dino) {
+        dino.style.left = `${value}%`;
+      }
+    }
     if (progress < 1) {
       requestAnimationFrame(tickProgress);
     }
@@ -597,7 +633,6 @@ function initMobilePreloader() {
     preloader.classList.add(step.theme);
     if (hudText) hudText.textContent = step.hud;
     if (stepEl) stepEl.textContent = `0${idx + 1} / 0${steps.length}`;
-    if (step.dive) triggerDinoDive();
 
     if (wordEl) {
       if (idx === 0) {
