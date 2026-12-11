@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 
 <head>
@@ -36,6 +36,34 @@
 
 <body>
 
+  <!-- MOBILE SPLASH PRELOADER -->
+  <div id="mobilePreloader" class="mobile-preloader theme-dark" aria-hidden="true">
+    <div class="mobile-preloader-hud">
+      <span class="mobile-preloader-status-badge">
+        <span class="mobile-preloader-dot"></span>
+        <span id="mobilePreloaderHudText">INITIALIZING</span>
+      </span>
+      <span class="mobile-preloader-step" id="mobilePreloaderStep">01 / 05</span>
+    </div>
+    <div class="mobile-preloader-stage">
+      <span class="mobile-preloader-word is-active" id="mobilePreloaderWord">Welcome to my portfolio</span>
+    </div>
+    <div class="mobile-preloader-progress-wrap">
+      <div class="mobile-preloader-dino-lane" aria-hidden="true">
+        <div class="mobile-preloader-dino" id="mobilePreloaderDino">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+            <path d="M13 2h7v2h1v5h-4v1h2v1h-4v3h-1v2h-1v4h2v2h-4v-4H9v4H5v-2h2v-3H5v-2H3v-4h2v2h2v-2h2V8h2V4h2V2zm3 2v2h2V4h-2z"/>
+          </svg>
+        </div>
+        <span class="mobile-preloader-hole"></span>
+      </div>
+      <div class="mobile-preloader-progress-track">
+        <div class="mobile-preloader-progress-fill" id="mobilePreloaderBar"></div>
+      </div>
+      <div class="mobile-preloader-pct" id="mobilePreloaderPct">0%</div>
+    </div>
+  </div>
+
   <!-- Navigation Bar -->
   <header class="navbar">
     <div class="container nav-container">
@@ -48,7 +76,7 @@
           <li><a href="#tentang" class="nav-item-link" data-i18n="about">Tentang</a></li>
           <li><a href="#pengalaman" class="nav-item-link" data-i18n="experience">Pengalaman</a></li>
           <li><a href="#proyek" class="nav-item-link" data-i18n="projects">Proyek</a></li>
-          <li><a href="#keahlian" class="nav-item-link" data-i18n="skills">Core Skills</a></li>
+          <li><a href="#keahlian" class="nav-item-link" data-i18n="skills">Keahlian</a></li>
           <li><a href="#pencapaian" class="nav-item-link" data-i18n="achievements">Pencapaian</a></li>
           <li><a href="#sertifikasi" class="nav-item-link" data-i18n="certifications">Sertifikasi</a></li>
           <li><a href="#kontak" class="nav-item-link" data-i18n="contact">Kontak</a></li>
@@ -60,7 +88,7 @@
           <button class="lang-btn active" type="button" data-lang="id">ID</button>
           <button class="lang-btn" type="button" data-lang="en">EN</button>
         </div>
-        <a href="assets/CV_MuhammadReyhanFadinar_QA_2026.pdf?v=2" target="_blank" rel="noopener" class="btn-nav-cv"
+        <a href="assets/cv/CV-ATS_MuhammadReyhanFr.pdf" target="_blank" rel="noopener" class="btn-nav-cv"
           title="Lihat CV Muhammad Reyhan Fadina R (PDF)">CV</a>
         <button type="button" class="mobile-menu-btn" id="mobileToggle" aria-label="Menu Navigasi">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -88,7 +116,7 @@
             <div class="hero-role" data-i18n="heroRole">System Analyst, QA Tester & IT Support</div>
 
             <div class="hero-cert-badge">
-              <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.png" alt="Logo BNSP"
+              <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.webp" alt="Logo BNSP"
                 class="hero-cert-logo" />
               <div class="cert-badge-text">
                 <strong data-i18n="heroCertTitle">System Analyst · Kompeten</strong>
@@ -104,7 +132,7 @@
 
             <div class="hero-actions">
               <a href="#proyek" class="btn btn-primary" id="btnExplore" data-i18n="explore">Jelajahi Proyek</a>
-              <a href="assets/CV_MuhammadReyhanFadinar_QA_2026.pdf?v=2" target="_blank" rel="noopener"
+              <a href="assets/cv/CV-ATS_MuhammadReyhanFr.pdf" target="_blank" rel="noopener"
                 class="btn btn-secondary" id="btnViewCv" data-i18n="viewCv">Lihat CV (PDF)</a>
             </div>
 
@@ -112,13 +140,13 @@
             <div class="hero-instansi-strip">
               <span class="hero-instansi-label" data-i18n="institution">Afiliasi & Institusi:</span>
               <div class="hero-instansi-item" title="Universitas Logistik dan Bisnis Internasional">
-                <img src="assets/logos/ulbi.png" alt="Logo ULBI" />
+                <img src="assets/logos/ulbi.webp" alt="Logo ULBI" />
               </div>
               <div class="hero-instansi-item" title="Dinas Perkebunan Provinsi Jawa Barat">
-                <img src="assets/logos/disbun.png" alt="Logo Dinas Perkebunan Provinsi Jawa Barat" />
+                <img src="assets/logos/disbun.webp" alt="Logo Dinas Perkebunan Provinsi Jawa Barat" />
               </div>
               <div class="hero-instansi-item" title="Badan Nasional Sertifikasi Profesi">
-                <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.png" alt="Logo BNSP" />
+                <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.webp" alt="Logo BNSP" />
               </div>
             </div>
           </div>
@@ -238,7 +266,7 @@
             <div class="exp-detail">
               <div class="exp-header-with-logo">
                 <div class="exp-logo-badge" title="Dinas Perkebunan Provinsi Jawa Barat">
-                  <img src="assets/logos/disbun.png" alt="Logo Dinas Perkebunan Jawa Barat" class="exp-logo-img" />
+                  <img src="assets/logos/disbun.webp" alt="Logo Dinas Perkebunan Jawa Barat" class="exp-logo-img" />
                 </div>
                 <div class="exp-title-group">
                   <h3 class="exp-role-title" data-i18n="expOneTitle">System Analyst & Web Developer</h3>
@@ -274,7 +302,7 @@
             <div class="exp-detail">
               <div class="exp-header-with-logo">
                 <div class="exp-logo-badge" title="Universitas Logistik dan Bisnis Internasional">
-                  <img src="assets/logos/ulbi.png" alt="Logo ULBI" class="exp-logo-img" />
+                  <img src="assets/logos/ulbi.webp" alt="Logo ULBI" class="exp-logo-img" />
                 </div>
                 <div class="exp-title-group">
                   <h3 class="exp-role-title" data-i18n="expTwoTitle">Bendahara Organisasi</h3>
@@ -322,11 +350,11 @@
           <div class="clean-project-card">
             <a href="sibansar.html" class="project-card-header-box">
               <div class="project-visual-stack" aria-hidden="true">
-                <img src="assets/implementasi/sibansar-dashboard-operator.png" alt="" class="mockup-sheet sheet-back"
+                <img src="assets/implementasi/sibansar-dashboard-operator.webp" alt="" class="mockup-sheet sheet-back"
                   loading="lazy" />
-                <img src="assets/implementasi/sibansar-kelola-pengajuan.png" alt="" class="mockup-sheet sheet-mid"
+                <img src="assets/implementasi/sibansar-kelola-pengajuan.webp" alt="" class="mockup-sheet sheet-mid"
                   loading="lazy" />
-                <img src="assets/implementasi/sibansar-dashboard-kabid.png" alt="" class="mockup-sheet sheet-front"
+                <img src="assets/implementasi/sibansar-dashboard-kabid.webp" alt="" class="mockup-sheet sheet-front"
                   loading="lazy" />
               </div>
               <div class="card-header-overlay">
@@ -340,7 +368,7 @@
             <div class="card-content-clean">
               <div class="project-brand-row">
                 <div class="project-app-icon green-icon">
-                  <img src="assets/logos/disbun.png" alt="Logo Dinas Perkebunan" class="project-app-logo" />
+                  <img src="assets/logos/disbun.webp" alt="Logo Dinas Perkebunan" class="project-app-logo" />
                 </div>
                 <div class="project-brand-meta">
                   <div class="project-brand-title">SIBANSAR</div>
@@ -354,7 +382,7 @@
                 <span class="project-role-text" data-i18n="projectOneRoleText">System Analyst, QA Tester & Web
                   Developer</span>
                 <span class="project-instansi-text" data-i18n="projectOneInstansiText">
-                  <img src="assets/logos/disbun.png" alt="Disbun Jabar" class="instansi-inline-logo" />
+                  <img src="assets/logos/disbun.webp" alt="Disbun Jabar" class="instansi-inline-logo" />
                   Dinas Perkebunan Provinsi Jawa Barat
                 </span>
               </div>
@@ -410,11 +438,11 @@
           <div class="clean-project-card">
             <a href="sipostam.html" class="project-card-header-box">
               <div class="project-visual-stack" aria-hidden="true">
-                <img src="assets/implementasi/sipostam-dashboard-admin.png" alt="" class="mockup-sheet sheet-back"
+                <img src="assets/implementasi/sipostam-dashboard-admin.webp" alt="" class="mockup-sheet sheet-back"
                   loading="lazy" />
-                <img src="assets/implementasi/sipostam-kelola-produk.png" alt="" class="mockup-sheet sheet-mid"
+                <img src="assets/implementasi/sipostam-kelola-produk.webp" alt="" class="mockup-sheet sheet-mid"
                   loading="lazy" />
-                <img src="assets/implementasi/sipostam-transaksi-penjualan.png" alt="" class="mockup-sheet sheet-front"
+                <img src="assets/implementasi/sipostam-transaksi-penjualan.webp" alt="" class="mockup-sheet sheet-front"
                   loading="lazy" />
               </div>
               <div class="card-header-overlay">
@@ -505,11 +533,11 @@
           <div class="clean-project-card">
             <a href="simpppw.html" class="project-card-header-box">
               <div class="project-visual-stack" aria-hidden="true">
-                <img src="assets/simpppw-analisis/ui-dashboard-admin.png" alt="" class="mockup-sheet sheet-back"
+                <img src="assets/simpppw-analisis/ui-dashboard-admin.webp" alt="" class="mockup-sheet sheet-back"
                   loading="lazy" />
-                <img src="assets/simpppw-analisis/ui-kelola-tugas.png" alt="" class="mockup-sheet sheet-mid"
+                <img src="assets/simpppw-analisis/ui-kelola-tugas.webp" alt="" class="mockup-sheet sheet-mid"
                   loading="lazy" />
-                <img src="assets/simpppw-analisis/ui-dashboard-pm.png" alt="" class="mockup-sheet sheet-front"
+                <img src="assets/simpppw-analisis/ui-dashboard-pm.webp" alt="" class="mockup-sheet sheet-front"
                   loading="lazy" />
               </div>
               <div class="card-header-overlay">
@@ -591,7 +619,7 @@
       <div class="container">
         <div class="section-heading-clean">
           <div class="badge-tag" data-i18n="skillsBadge">KOMPETENSI</div>
-          <h2 data-i18n="skillsTitle">Core Skills</h2>
+          <h2 data-i18n="skillsTitle">Keahlian Utama</h2>
         </div>
 
         <div class="skills-columns-grid">
@@ -874,15 +902,15 @@
       <div class="container">
         <div class="section-heading-clean">
           <div class="badge-tag" data-i18n="achievementBadge">TRACK RECORD</div>
-          <h2 data-i18n="achievementTitle">Achievements &amp; Contributions</h2>
+          <h2 data-i18n="achievementTitle">Pencapaian &amp; Kontribusi</h2>
         </div>
 
         <div class="achievement-timeline">
           <article class="achievement-item">
-            <div class="achievement-date">31 Agustus 2026 · ULBI</div>
+            <div class="achievement-date" data-i18n="ach1Date">31 Agustus 2026 · ULBI</div>
             <div class="achievement-copy">
-              <h3>Lulus D3 Manajemen Informatika (IPK 3.69 / 4.00)</h3>
-              <p>Universitas Logistik dan Bisnis Internasional (ULBI), Bandung. Menyelesaikan masa studi dengan
+              <h3 data-i18n="ach1Title">Lulus D3 Manajemen Informatika (IPK 3.69 / 4.00)</h3>
+              <p data-i18n="ach1Desc">Universitas Logistik dan Bisnis Internasional (ULBI), Bandung. Menyelesaikan masa studi dengan
                 konsistensi nilai akademik tinggi di bidang rekayasa sistem informasi.</p>
             </div>
           </article>
@@ -890,8 +918,8 @@
           <article class="achievement-item">
             <div class="achievement-date">2026</div>
             <div class="achievement-copy">
-              <h3>Pembangunan Sistem Informasi SIBANSAR di Dinas Perkebunan Jabar</h3>
-              <p>Membantu digitalisasi alur verifikasi berkas pengajuan bantuan sarana prasarana kelompok tani se-Jawa
+              <h3 data-i18n="ach2Title">Pembangunan Sistem Informasi SIBANSAR di Dinas Perkebunan Jabar</h3>
+              <p data-i18n="ach2Desc">Membantu digitalisasi alur verifikasi berkas pengajuan bantuan sarana prasarana kelompok tani se-Jawa
                 Barat hingga tahap pengujian fungsional dan serah terima.</p>
               <a href="sibansar.html" class="simple-link" data-i18n="homeProofLink">Lihat bukti <span
                   aria-hidden="true">↗</span></a>
@@ -899,10 +927,10 @@
           </article>
 
           <article class="achievement-item">
-            <div class="achievement-date">Mei 2025 – Mei 2026 · HMMI ULBI</div>
+            <div class="achievement-date" data-i18n="ach3Date">Mei 2025 – Mei 2026 · HMMI ULBI</div>
             <div class="achievement-copy">
-              <h3>Bendahara Umum HMMI ULBI (Periode 2025–2026)</h3>
-              <p>Mengontrol arus kas masuk-keluar seluruh program kerja himpunan mahasiswa, menyusun Rencana Anggaran
+              <h3 data-i18n="ach3Title">Bendahara Umum HMMI ULBI (Periode 2025–2026)</h3>
+              <p data-i18n="ach3Desc">Mengontrol arus kas masuk-keluar seluruh program kerja himpunan mahasiswa, menyusun Rencana Anggaran
                 Biaya (RAB), dan menyusun laporan pertanggungjawaban keuangan.</p>
               <a href="assets/Sertifikat_HMMI.pdf" target="_blank" rel="noopener" class="simple-link"
                 data-i18n="homeProofLink">Lihat bukti <span aria-hidden="true">↗</span></a>
@@ -912,8 +940,8 @@
           <article class="achievement-item">
             <div class="achievement-date">2025–2026</div>
             <div class="achievement-copy">
-              <h3>Sertifikasi Kompetensi BNSP &amp; Pelatihan Enterprise SAP</h3>
-              <p>Tersertifikasi kompeten sebagai System Analyst oleh Badan Nasional Sertifikasi Profesi (BNSP) serta
+              <h3 data-i18n="ach4Title">Sertifikasi Kompetensi BNSP &amp; Pelatihan Enterprise SAP</h3>
+              <p data-i18n="ach4Desc">Tersertifikasi kompeten sebagai System Analyst oleh Badan Nasional Sertifikasi Profesi (BNSP) serta
                 menyelesaikan program SAP Overview dan SAP ABAP Workbench.</p>
             </div>
           </article>
@@ -934,23 +962,23 @@
           <div class="cert-featured-card">
             <div class="cert-header-with-logo">
               <div class="cert-badge-row">
-                <div class="cert-lsp-brand" title="Lembaga Sertifikasi Profesi ULBI"><img src="assets/logos/ulbi.png"
+                <div class="cert-lsp-brand" title="Lembaga Sertifikasi Profesi ULBI"><img src="assets/logos/ulbi.webp"
                     alt="ULBI" class="cert-ulbi-logo-inline" /><span data-i18n="certLspBrand">LSP ULBI</span></div>
                 <span class="kompeten-pill" data-i18n="certLabelCompetent">Kompeten</span>
               </div>
               <div class="cert-logo-group">
                 <div class="cert-logo-box" title="Badan Nasional Sertifikasi Profesi">
-                  <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.png" alt="Logo BNSP"
+                  <img src="assets/logos/Logo_Badan_Nasional_Sertifikasi_Profesi.webp" alt="Logo BNSP"
                     class="cert-bnsp-logo-img" />
                 </div>
               </div>
             </div>
             <h3 class="cert-featured-title" data-i18n="certBnspTitle">System Analyst</h3>
-            <div class="cert-featured-issuer" data-i18n="certBspIssuer">National Professional Certification Agency
-              (BNSP) · LSP ULBI · October 2026</div>
+            <div class="cert-featured-issuer" data-i18n="certBspIssuer">Badan Nasional Sertifikasi Profesi (BNSP) · LSP ULBI · Oktober 2026</div>
             <p class="cert-featured-desc" data-i18n="certBspDesc">
-              Professional competency test validating expertise in software requirements analysis,
-              business process flow diagram design, data modeling, and technical specification (SRS) preparation.
+              Sertifikasi profesi System Analyst yang memvalidasi kompetensi dalam analisis kebutuhan sistem,
+              pemodelan proses bisnis, pemodelan data, serta penyusunan Software Requirements Specification (SRS)
+              secara terstruktur dan profesional.
             </p>
             <div class="cert-footer-status">
               <span data-i18n="certStatusVerified">✓ Sertifikasi Resmi Terverifikasi</span>
@@ -1097,92 +1125,6 @@
     </div>
   </div>
 
-  <!-- CASE STUDY DEEP DIVE MODAL -->
-  <div class="modal-overlay" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-container">
-      <div class="modal-header">
-        <div>
-          <h2 style="font-size: 1.25rem; color: var(--text-main);" id="modalTitle">Judul Proyek</h2>
-          <div id="modalSubtitle" style="font-size: 0.82rem; color: var(--accent-blue); font-weight: 600;">Subjudul
-          </div>
-        </div>
-        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-
-      <div class="modal-body">
-
-        <!-- Meta Details -->
-        <div
-          style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; background: var(--bg-surface); border: 1px solid var(--border-light); padding: 14px; border-radius: var(--radius-sm);">
-          <div>
-            <span
-              style="font-size: 0.72rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">PERAN
-              DALAM PROYEK</span>
-            <div id="modalRole" style="font-weight: 600; color: var(--text-main); font-size: 0.88rem; margin-top: 2px;">
-              Peran</div>
-          </div>
-          <div>
-            <span
-              style="font-size: 0.72rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">PERIODE
-              PENGERJAAN</span>
-            <div id="modalDuration"
-              style="font-weight: 600; color: var(--text-main); font-size: 0.88rem; margin-top: 2px;">Periode</div>
-          </div>
-        </div>
-
-        <!-- Problem & Solution -->
-        <div>
-          <h3 class="case-section-title">Latar Belakang Permasalahan</h3>
-          <p id="modalProblem" style="color: var(--text-body); font-size: 0.9rem; line-height: 1.65;"></p>
-        </div>
-
-        <div>
-          <h3 class="case-section-title">Solusi & Rekayasa Sistem</h3>
-          <p id="modalSolution" style="color: var(--text-body); font-size: 0.9rem; line-height: 1.65;"></p>
-        </div>
-
-        <!-- Actors & Roles -->
-        <div>
-          <h3 class="case-section-title">Aktor & Hak Akses Pengguna (RBAC)</h3>
-          <div id="modalActors" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;"></div>
-        </div>
-
-        <!-- Testing & QA Strategy -->
-        <div>
-          <h3 class="case-section-title">Strategi Pengujian (QA Tester & Testing)</h3>
-          <ul id="modalTesting" style="list-style: none; display: flex; flex-direction: column; gap: 8px;"></ul>
-        </div>
-
-        <!-- Real System Implementation Screenshots -->
-        <div>
-          <h3 class="case-section-title">Bukti Gambar Implementasi Sistem (Tangkapan Layar Nyata)</h3>
-          <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 12px;">Tangkapan layar antarmuka sistem
-            yang telah terimplementasi dan diuji sesuai dokumen laporan resmi (Klik untuk memperbesar):</p>
-          <div id="modalImplementations" class="modal-impl-grid"></div>
-        </div>
-
-        <!-- Artifacts & Diagram Inspector -->
-        <div>
-          <h3 class="case-section-title">Artefak Diagram Analisis Sistem (Klik untuk Perbesar)</h3>
-          <div id="modalDiagrams" class="diagram-gallery"></div>
-        </div>
-
-        <!-- Tech Stack -->
-        <div>
-          <h3 class="case-section-title">Teknologi & Tools yang Digunakan</h3>
-          <div id="modalTech" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
   <!-- LIGHTBOX IMAGE ZOOM MODAL -->
   <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true">
     <div class="lightbox-content">
@@ -1203,6 +1145,7 @@
   <div id="toastNotice" class="toast-notice"></div>
 
   <!-- JavaScript -->
+  <script src="js/i18n.js?v=2.15" charset="UTF-8"></script>
   <script src="js/main.js?v=2.15" charset="UTF-8"></script>
 
   <!-- Navigation Active Underline Script (Instant & Direct) -->
